@@ -26,6 +26,7 @@ jobs:
         uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
+          check-latest: true
 
       - name: Download dependencies
         run: go mod download
@@ -59,6 +60,7 @@ jobs:
         uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
+          check-latest: true
 
       - name: Check formatting
         run: |
@@ -93,6 +95,7 @@ jobs:
         uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
+          check-latest: true
 
       - name: Run govulncheck
         run: go run golang.org/x/vuln/cmd/govulncheck@v1.11.0 ./...
